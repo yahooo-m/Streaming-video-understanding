@@ -93,6 +93,7 @@
 | **LiveStar** | 2025 | [📄 arXiv](https://arxiv.org/abs/2511.05299v1) | - | Live streaming star |
 | **StreamVLN** | 2025 | [📄 arXiv](https://arxiv.org/pdf/2507.05240) | - | Vision-language navigation |
 | **LION-FS** | 2025 | [📄 arXiv](https://arxiv.org/abs/2503.03663) | - | Few-shot learning |
+| **ROMA** | 2025 | [📄 arXiv](https://arxiv.org/pdf/2601.10323) | - | Omni-Multimodal Assistant |
 
 </div>
 
