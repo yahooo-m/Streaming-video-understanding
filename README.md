@@ -107,6 +107,7 @@
 
 | 🏆 Benchmark | 📅 Year | 📄 Paper | 💻 Code | 🎯 Focus Area |
 |:------------:|:-------:|:--------:|:-------:|:-------------|
+| **IVG-Bench** | 2026 | [📄 arXiv](https://arxiv.org/abs/2611.08286) | [💻 GitHub](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) | Interactive multi-turn evaluation with simulated users |
 | **OVO-Bench** | 2025 | - | [💻 GitHub](https://github.com/JoeLeelyf/OVO-Bench) | Online video understanding |
 | **StreamingBench** | 2025 | [📄 arXiv](https://arxiv.org/abs/2506.18472) | - | Comprehensive streaming eval |
 | **OmniMMI** | 2025 | [📄 arXiv](https://arxiv.org/pdf/2503.22952) | - | Omni-modal interaction |
